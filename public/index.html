@@ -1,12 +1,16 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-    <title>Caro's Peak Website</title>
-    <style type="text/css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carolina Sandoval Bardo | Engineering and Dance Portfolio</title>
+    <style>
         body {
-            font-family: Verdana;
+            font-family: Verdana, sans-serif;
             background: rgb(11, 11, 40);
             color: cornsilk;
+            margin: 0;
+            padding: 1em;
         }
 
         h1 {
@@ -15,34 +19,52 @@
             border-radius: 15px;
             background: rgb(230, 228, 221);
             color: rgb(65, 39, 65);
-            width: 450px;
+            max-width: 450px;
             margin: auto;
+            padding: 0.25em 0.5em;
         }
 
         main {
             display: block;
-            width: 70%;
+            max-width: 70%;
             margin: 2em auto;
             border: solid thin #c0bebe;
             border-radius: 15px;
             padding: 1em;
         }
-        
+
+        footer {
+            text-align: center;
+        }
+
         a:link { color: aqua; }
-        a:visited { color: aquamarine; }
+        a:visited { color: plum; }
+        a:focus { outline: 2px solid gold; outline-offset: 2px; }
+
+        @media (max-width: 600px) {
+            main { max-width: none; }
+        }
     </style>
 </head>
 <body>
-    <h1>Welcome to Carolina's First Website!</h1>
+    <header>
+        <h1>Welcome to Carolina's First Website!</h1>
+    </header>
     <main>
         <p>Hi! My name is Carolina Sandoval Bardo, or Caro for short.</p>
-        <p>I am currently an SJSU student that is also enrolled in CIS 047 taught at San Jos&eacute; City College.</p>
+        <p>I am currently an SJSU student who is also enrolled in CIS 047 at San Jos&eacute; City College.</p>
         <p>I have a passion for both engineering and dance.</p>
-        <p>Goals of mine include exploring product or project managment, and winning more dance competitions.</p>
-        <p>Short term goals include learning to create my own website utilizing course materials as a medium to design my digital portfolio.</p>
+
+        <h2>My Goals</h2>
+        <ul>
+            <li>Explore product or project management</li>
+            <li>Win more dance competitions</li>
+            <li>Short term: learn to create my own website, using course materials to design my digital portfolio</li>
+        </ul>
     </main>
 
-    <address>Copyright &copy; 2026, Carolina Sandoval Bardo</address>
-
+    <footer>
+        <p>Copyright &copy; 2026, Carolina Sandoval Bardo</p>
+    </footer>
 </body>
 </html>
